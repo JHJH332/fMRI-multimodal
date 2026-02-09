@@ -1,4 +1,4 @@
-# fMRI-multimodal (sample)
+# fMRI-multimodal
 
 ## Setup
 pip install -r requirements.txt
